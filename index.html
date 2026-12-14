@@ -1,0 +1,43 @@
+<!doctype html>
+<html lang="hi"><head><meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<title>Marvel Complete Guide</title>
+<meta name="description" content="Marvel movies aur series ka watch tracker: release order, story order, character-wise.">
+<meta name="theme-color" content="#8c0d12">
+<link rel="manifest" href="manifest.webmanifest">
+<link rel="icon" href="assets/icon-192.png">
+<link rel="apple-touch-icon" href="assets/icon-192.png">
+<link rel="stylesheet" href="style.css">
+</head><body>
+<header class="hero"><div class="wrap">
+<p class="date">Marvel Complete Guide, data 14 Dec 2026</p>
+<h1>Kya dekha, kya baaki</h1>
+<p class="sub">MCU, Netflix aur non-MCU ke saare titles. Tick lagao, progress dekho, list export karo.</p>
+<div id="stats" class="stats"></div>
+</div></header>
+<nav class="bar"><div class="wrap">
+<div class="tabs" id="tabs" role="tablist"></div>
+<div class="tools">
+<input id="q" type="search" placeholder="Title ya character dhundo" aria-label="Search">
+<div class="seg" id="flt" aria-label="Filter"><button data-v="all" class="on">Sab</button><button data-v="unseen">Baaki</button><button data-v="seen">Dekh liya</button></div>
+<div class="seg" id="ord" aria-label="Order"><button data-v="rel" class="on">Release</button><button data-v="story">Story</button></div>
+<button class="btn pri" id="xbtn">Export</button>
+<button class="btn" id="ibtn" hidden>Install</button>
+</div></div></nav>
+<main class="wrap" id="main"></main>
+<footer class="wrap foot">
+<p>Alag-alag sites seasons, specials, One-Shots aur animated ko alag gintee hain, isliye total sab jagah match nahi karta. Yahan har title naam se listed hai.</p>
+<p>Avengers: Doomsday 18 Dec 2026 ko aayegi, tab tak uska box locked hai. Brand New Day aur Doomsday ki story placement provisional hai. Yeh unofficial fan guide hai, Marvel ya Disney se affiliated nahi. Aapka progress sirf is device ke browser mein save hota hai.</p>
+</footer>
+<div id="inst" hidden><span>Isse app ki tarah install karo, offline bhi chalega.</span><button class="btn pri" id="iok">Install</button><button class="btn" id="ino">Baad mein</button></div>
+<dialog id="dlg"><div class="dh"><h2>Export</h2><p>Dekh liya aur baaki, alag-alag list mein.</p></div>
+<div class="da">
+<button class="btn pri" id="pdf">PDF banao (Save as PDF)</button>
+<button class="btn" id="txt">List .txt download</button>
+<button class="btn" id="csv">Sheet .csv download</button>
+<button class="btn" id="rst">Saare tick reset karo</button>
+<button class="btn" id="cls">Band karo</button>
+</div></dialog>
+<section id="prt"></section>
+<script src="data.js"></script><script src="app.js"></script>
+</body></html>
